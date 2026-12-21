@@ -3,7 +3,7 @@ import java.util.Arrays;
 import java.util.Random;
 
 
-public class Lesson_2_2 {
+public class Main {
     public static void main(String[] args) {
         printThreeWords();
         checkSumSign();
